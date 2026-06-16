@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "HarvestHub",
+    "slug": "harvesthub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/harvesthub-splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B3D1A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.harvesthub.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logo.png",
+        "backgroundColor": "#0B3D1A"
+      },
+      "package": "com.harvesthub.app"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow HarvestHub to access your photos to upload product images.",
+          "cameraPermission": "Allow HarvestHub to use your camera to take product photos."
+        }
+      ]
+    ]
+  }
+}
